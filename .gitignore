@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+.claude/
+
+# tmp/ scratch dir: tracked via .gitkeep, contents ignored
+tmp/*
+!tmp/.gitkeep
